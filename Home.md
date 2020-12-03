@@ -29,7 +29,7 @@ English Version: Coming soon (btw I am lazy uwu)
 | v5.4.0 "Shiron"  |  :white_check_mark:      | 2021/05/10       |
 | v5.4.1 "Wind Dragon"  | :white_check_mark:       | 2020/12/09       |
 | v5.5.0 "Shu"  | :x:       | 2020/12/03       |
-| v5.5.1 "Wind Saga"  | :white_check_mark:       | 2020/12/09       |
+| v5.5.1 "Wind Saga"  | :white_check_mark:       | 2020/12/25       |
 
 ## FAQ
 
