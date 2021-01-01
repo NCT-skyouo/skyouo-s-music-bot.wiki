@@ -30,7 +30,7 @@ English Version: Coming soon (btw I am lazy uwu)
 | v5.4.1 "Wind Dragon"  | :x:       | 2020/12/09       |
 | v5.5.0 "Shu"  | :x:       | 2020/12/03       |
 | v5.5.1 "Wind Saga"  |  :x:       | 2020/12/25       |
-| v5.6.0 "Kristen"  | ✅ :       | 2021/01/23       |
+| v5.6.0 "Kristen"  | ✅         | 2021/01/23       |
 
 ## FAQ
 
