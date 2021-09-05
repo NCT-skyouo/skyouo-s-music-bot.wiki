@@ -1,6 +1,6 @@
 # 歡迎來到 skyouo 的音樂機器人  
 
-English Version: Coming soon (btw I am lazy uwu)
+English Version: Coming soon
 
 ## 歷史版本
 
@@ -32,22 +32,3 @@ English Version: Coming soon (btw I am lazy uwu)
 | v5.5.1 "Wind Saga"  |  :x:       | 2020/12/25       |
 | v5.6.0 "Kristen"  | :x:         | 2021/07/30       |
 | v5.7.0 "Leo"  | :x:         | 2021/07/30       |
-
-## FAQ
-
-#### Q1. 什麼是 v5?
-
-v5 是一個 開源的 Discord 機器人, 其目標是讓大家擁有一個好用且多樣性的機器人,
-
-#### Q2. v5 的歷史
-
-我從 2020/09/13 開始製作 v5, 在 2020/10/24 發布首個 LTS 支援版本 ``v5.2.1``
-
-在開發過程我遭遇許多困難的問題 (例如歌詞抓取, 還有正在做的多語系支援)
-
-(OS: 希望未來都能一一解決吧)
-
-#### Q3. 動力從哪裡來?
-
-我: $$$ uwu (if you want to donate me, dm me in Discord: NCT skyouo#4092, paypal)
-
